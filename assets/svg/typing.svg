@@ -1,6 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 44" width="820" height="44">
-  <rect width="820" height="44" rx="22" fill="#131926" stroke="#f59e0b" stroke-opacity="0.35"/>
-  <text x="410" y="28" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, system-ui, sans-serif" font-size="15" font-weight="700">
-    ⚡ Control safqaeg.pages.dev &amp; Safqa Hub from Windows, macOS &amp; Android — 100% Free &amp; Open Source
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="Safqa Hub Pro — Animated Bilingual Tagline Bar">
+  <defs>
+    <linearGradient id="ty-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#131c2e"/>
+      <stop offset="100%" stop-color="#090f18"/>
+    </linearGradient>
+
+    <linearGradient id="ty-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="ty-glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="ty-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="ty-pill">
+      <rect x="2" y="2" width="896" height="52" rx="26"/>
+    </clipPath>
+
+    <!-- Animated typing reveal window -->
+    <clipPath id="ty-reveal">
+      <rect x="58" y="6" width="784" height="44">
+        <animate attributeName="width"
+          values="784;784;0;784;784;0;784;784;0;784;784;0;784"
+          keyTimes="0;0.21;0.245;0.295;0.46;0.495;0.545;0.71;0.745;0.795;0.96;0.985;1"
+          dur="18s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ty-pill)">
+    <rect width="900" height="56" fill="url(#ty-bg)"/>
+
+    <!-- Subtle top highlight -->
+    <rect x="60" y="2" width="780" height="1.5" fill="#fde68a" fill-opacity="0.28"/>
+
+    <!-- Sweeping specular glint -->
+    <rect x="-180" y="0" width="180" height="56" fill="url(#ty-glint)">
+      <animate attributeName="x" from="-180" to="920" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Live Status LED on left -->
+    <circle cx="34" cy="28" r="5" fill="#34d399" filter="url(#ty-glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Cycling Bilingual Taglines (Phrase 1 visible immediately at t=0!) -->
+    <g clip-path="url(#ty-reveal)" font-family="'Segoe UI', 'Noto Naskh Arabic UI', -apple-system, system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+      <text x="450" y="34" fill="#fef3c7" opacity="1">
+        ⚡ Control safqaeg.pages.dev &amp; Safqa Hub from Windows, macOS &amp; Android — 100% Free
+        <animate attributeName="opacity" values="1;1;0;0;0;0;0;1" keyTimes="0;0.23;0.245;0.5;0.75;0.975;0.985;1" dur="18s" repeatCount="indefinite"/>
+      </text>
+
+      <text x="450" y="34" fill="#a7f3d0" opacity="0">
+        ✨ 90 Pro Features · 27+ AI Agents · 61K+ Turso Live Catalog · 29 Egyptian Stores
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;0.24;0.255;0.48;0.495;0.75;0.99;1" dur="18s" repeatCount="indefinite"/>
+      </text>
+
+      <text x="450" y="34" fill="#fde68a" opacity="0">
+        ⚡ صفقة هاب برو — مركز القيادة الذكي متعدد المنصات بمزامنة حية ومجاني 100%
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;0.25;0.49;0.505;0.73;0.745;0.99;1" dur="18s" repeatCount="indefinite"/>
+      </text>
+
+      <text x="450" y="34" fill="#bae6fd" opacity="0">
+        🔄 Live MCP + A2A Edge Gateway · Auto OS Locale (6 Languages) · Offline Queue
+        <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0" keyTimes="0;0.25;0.5;0.74;0.755;0.76;0.965;0.98;1" dur="18s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Blinking Golden Command Cursor on right -->
+    <rect x="854" y="16" width="3.5" height="24" rx="1.75" fill="#fbbf24" filter="url(#ty-glow)">
+      <animate attributeName="opacity" values="1;0.12;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1.5" y="1.5" width="897" height="53" rx="26.5" fill="none" stroke="url(#ty-border)" stroke-width="1.6"/>
 </svg>

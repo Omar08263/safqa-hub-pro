@@ -1,18 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Safqa Hub Pro v2.0 — Light Pearl Edition">
   <defs>
-    <linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fffbeb"/>
-      <stop offset="50%" stop-color="#f8fafc"/>
+    <linearGradient id="hl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf6"/>
+      <stop offset="48%" stop-color="#f8fafc"/>
       <stop offset="100%" stop-color="#ecfdf5"/>
     </linearGradient>
-    <linearGradient id="goldl" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#b45309"/>
-      <stop offset="50%" stop-color="#d97706"/>
+
+    <linearGradient id="hl-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <linearGradient id="hl-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="35%" stop-color="#d97706"/>
+      <stop offset="70%" stop-color="#047857"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
+
+    <linearGradient id="hl-ring-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.06"/>
+      <stop offset="40%" stop-color="#d97706" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="hl-ring-em" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="hl-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="hl-aura-gold" cx="46%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hl-aura-em" cx="70%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="hl-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+
+    <clipPath id="hl-clip">
+      <rect x="2" y="2" width="1196" height="316" rx="22"/>
+    </clipPath>
+
+    <path id="hl-orbit-1" d="M 110,164 A 490,82 0 1,1 1090,164 A 490,82 0 1,1 110,164"/>
+    <path id="hl-orbit-2" d="M 220,160 A 380,62 0 1,0 980,160 A 380,62 0 1,0 220,160"/>
   </defs>
-  <rect width="1200" height="280" rx="22" fill="url(#bgl)" stroke="#e2e8f0" stroke-width="2"/>
-  <text x="600" y="112" text-anchor="middle" fill="url(#goldl)" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">SAFQA HUB PRO</text>
-  <text x="600" y="158" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">صفقة هاب برو · مركز القيادة المستقل متعدد المنصات</text>
-  <text x="600" y="205" text-anchor="middle" fill="#475569" font-family="ui-monospace, monospace" font-size="15">Windows · macOS · Android  |  90 Pro Features  |  Auto System Locale  |  Live MCP + A2A Sync</text>
+
+  <g clip-path="url(#hl-clip)">
+    <rect width="1200" height="320" fill="url(#hl-bg)"/>
+
+    <!-- Perspective Pearl Grid -->
+    <g stroke="#b45309" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="248" x2="1200" y2="248"/>
+      <line x1="0" y1="274" x2="1200" y2="274"/>
+      <line x1="0" y1="302" x2="1200" y2="302"/>
+      <line x1="600" y1="180" x2="60" y2="320"/>
+      <line x1="600" y1="180" x2="260" y2="320"/>
+      <line x1="600" y1="180" x2="460" y2="320"/>
+      <line x1="600" y1="180" x2="600" y2="320"/>
+      <line x1="600" y1="180" x2="740" y2="320"/>
+      <line x1="600" y1="180" x2="940" y2="320"/>
+      <line x1="600" y1="180" x2="1140" y2="320"/>
+    </g>
+
+    <!-- Soft Warm Gold & Emerald Auras -->
+    <ellipse cx="540" cy="145" rx="430" ry="180" fill="url(#hl-aura-gold)">
+      <animate attributeName="rx" values="390;460;390" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="760" cy="170" rx="340" ry="155" fill="url(#hl-aura-em)">
+      <animate attributeName="rx" values="300;365;300" dur="8.5s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Subtle Geometric Faceted Crystal Watermark -->
+    <g transform="translate(600 156)" opacity="0.35">
+      <polygon points="0,-106 32,-32 106,0 32,32 0,106 -32,32 -106,0 -32,-32" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.28" stroke-width="1.2"/>
+      <polygon points="0,-76 54,-54 76,0 54,54 0,76 -54,54 -76,0 -54,-54" fill="none" stroke="#059669" stroke-opacity="0.22" stroke-width="1"/>
+    </g>
+
+    <!-- 3D Perspective Rings -->
+    <g transform="rotate(-7 600 164)">
+      <ellipse cx="600" cy="164" rx="490" ry="82" fill="none" stroke="url(#hl-ring-gold)" stroke-width="2.2"/>
+      <ellipse cx="600" cy="164" rx="465" ry="74" fill="none" stroke="#059669" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="8 12">
+        <animate attributeName="stroke-dashoffset" from="0" to="-160" dur="12s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle r="4.8" fill="#d97706">
+        <animateMotion dur="11s" repeatCount="indefinite"><mpath href="#hl-orbit-1"/></animateMotion>
+      </circle>
+      <circle r="3.6" fill="#059669">
+        <animateMotion dur="11s" begin="-5.5s" repeatCount="indefinite"><mpath href="#hl-orbit-1"/></animateMotion>
+      </circle>
+    </g>
+
+    <g transform="rotate(6 600 160)">
+      <ellipse cx="600" cy="160" rx="380" ry="62" fill="none" stroke="url(#hl-ring-em)" stroke-width="1.8"/>
+      <circle r="4.2" fill="#0d9488">
+        <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#hl-orbit-2"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- Sweeping Champagne Light Beam -->
+    <polygon points="-180,0 -20,0 -120,320 -280,320" fill="url(#hl-beam)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1620 0" dur="6.8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Floating Frosted Pearl Chips (Left) -->
+    <g filter="url(#hl-shadow)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="5.2s" repeatCount="indefinite"/>
+        <rect x="34" y="42" width="166" height="36" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="52" cy="60" r="4.2" fill="#059669">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+        </circle>
+        <text x="65" y="64" fill="#065f46" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">LIVE MCP · A2A</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,5;0,0" dur="6s" repeatCount="indefinite"/>
+        <rect x="22" y="138" width="174" height="40" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#d97706" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="34" y="149" width="3" height="18" rx="1.5" fill="#d97706"/>
+        <text x="46" y="156" fill="#78350f" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="12" font-weight="800">90 PRO FEATURES</text>
+        <text x="46" y="170" fill="#64748b" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="9.5" font-weight="600">9 Sovereign Domains</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="5.6s" repeatCount="indefinite"/>
+        <rect x="44" y="238" width="178" height="36" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#0284c7" stroke-opacity="0.38" stroke-width="1.2"/>
+        <text x="133" y="260" text-anchor="middle" fill="#0369a1" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.6">WIN · MAC · ANDROID</text>
+      </g>
+    </g>
+
+    <!-- Floating Frosted Pearl Chips (Right) -->
+    <g filter="url(#hl-shadow)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,5;0,0" dur="5.4s" repeatCount="indefinite"/>
+        <rect x="1000" y="42" width="166" height="36" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#d97706" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="1018" cy="60" r="4.2" fill="#d97706">
+          <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1031" y="64" fill="#92400e" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.7">27+ AI AGENTS</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="6.2s" repeatCount="indefinite"/>
+        <rect x="996" y="138" width="182" height="40" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#059669" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="1163" y="149" width="3" height="18" rx="1.5" fill="#059669"/>
+        <text x="1010" y="156" fill="#065f46" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="12" font-weight="800">61K+ TURSO LIVE</text>
+        <text x="1010" y="170" fill="#64748b" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="9.5" font-weight="600">29 Egyptian Stores</text>
+      </g>
+
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,4;0,0" dur="5.8s" repeatCount="indefinite"/>
+        <rect x="974" y="238" width="182" height="36" rx="12" fill="#ffffff" fill-opacity="0.92" stroke="#7c3aed" stroke-opacity="0.38" stroke-width="1.2"/>
+        <text x="1065" y="260" text-anchor="middle" fill="#6d28d9" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.5">AUTO LOCALE · $0 COST</text>
+      </g>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <g>
+      <rect x="424" y="34" width="352" height="28" rx="14" fill="#ffffff" fill-opacity="0.92" stroke="#d97706" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="442" cy="48" r="3.5" fill="#059669">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="606" y="52" text-anchor="middle" fill="#92400e" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="11" font-weight="800" letter-spacing="2">SOVEREIGN COMMAND SUITE · V2.0</text>
+    </g>
+
+    <!-- Main Burnished Gold & Emerald Title -->
+    <g filter="url(#hl-shadow)">
+      <text x="544" y="135" text-anchor="middle" fill="url(#hl-title)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="3">SAFQA HUB PRO</text>
+      <rect x="858" y="96" width="78" height="36" rx="11" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+      <text x="897" y="120" text-anchor="middle" fill="#b45309" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="18" font-weight="900" letter-spacing="0.8">v2.0</text>
+    </g>
+
+    <!-- Crisp Arabic Bilingual Tagline -->
+    <text x="600" y="188" text-anchor="middle" fill="#0f172a" font-family="'Noto Naskh Arabic UI', 'Segoe UI', Tahoma, system-ui, sans-serif" font-size="25" font-weight="700">صفقة هاب برو  ·  مركز القيادة المستقل متعدد المنصات</text>
+
+    <!-- Center Divider -->
+    <rect x="340" y="212" width="520" height="2" rx="1" fill="url(#hl-ring-gold)"/>
+
+    <!-- Bottom Capability Pill -->
+    <rect x="275" y="238" width="650" height="36" rx="18" fill="#ffffff" fill-opacity="0.9" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="600" y="261" text-anchor="middle" fill="#334155" font-family="'Droid Sans Mono', ui-monospace, SFMono-Regular, monospace" font-size="13" font-weight="600">Windows · macOS · Android  │  90 Pro Features  │  Auto OS Locale  │  MCP + A2A</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="23" fill="none" stroke="url(#hl-border)" stroke-width="2"/>
 </svg>

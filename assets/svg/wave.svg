@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Safqa Hub Pro v2.0 — Obsidian Gold Emerald Animated Wave Footer">
+  <defs>
+    <linearGradient id="wv-em" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="wv-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400e" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.42"/>
+      <stop offset="68%" stop-color="#fde68a" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="wv-crest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="30%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="wv-obs" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#05070c"/>
+    </linearGradient>
+
+    <filter id="wv-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="wv-clip">
+      <rect x="0" y="0" width="1200" height="100" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#wv-clip)">
+    <!-- Subtle transparent obsidian mist backdrop -->
+    <rect width="1200" height="100" fill="#060910" fill-opacity="0.01"/>
+
+    <!-- Wave Layer 1: Deep Emerald Horizon Wave (2400px seamless tile) -->
+    <g>
+      <path d="M 0,48 C 150,18 300,74 450,46 C 600,18 750,74 900,46 C 1050,18 1200,74 1350,46 C 1500,18 1650,74 1800,46 C 1950,18 2100,74 2250,46 L 2400,48 L 2400,100 L 0,100 Z" fill="url(#wv-em)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="14s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Wave Layer 2: Liquid Gold Shimmering Wave + Luminous Crest -->
+    <g>
+      <path d="M 0,54 C 150,82 300,26 450,54 C 600,82 750,26 900,54 C 1050,82 1200,26 1350,54 C 1500,82 1650,26 1800,54 C 1950,82 2100,26 2250,54 L 2400,54 L 2400,100 L 0,100 Z" fill="url(#wv-gold)"/>
+      <path d="M 0,54 C 150,82 300,26 450,54 C 600,82 750,26 900,54 C 1050,82 1200,26 1350,54 C 1500,82 1650,26 1800,54 C 1950,82 2100,26 2250,54" fill="none" stroke="url(#wv-crest)" stroke-width="2" filter="url(#wv-glow)"/>
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="10.5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Wave Layer 3: Foreground Volcanic Obsidian Wave -->
+    <g>
+      <path d="M 0,66 C 180,44 360,84 540,64 C 720,44 900,84 1080,64 C 1260,44 1440,84 1620,64 C 1800,44 1980,84 2160,64 L 2400,66 L 2400,100 L 0,100 Z" fill="url(#wv-obs)"/>
+      <path d="M 0,66 C 180,44 360,84 540,64 C 720,44 900,84 1080,64 C 1260,44 1440,84 1620,64 C 1800,44 1980,84 2160,64" fill="none" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1080 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Floating Golden & Emerald Motes -->
+    <g filter="url(#wv-glow)">
+      <circle cx="190" cy="36" r="2.5" fill="#fde68a"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="440" cy="28" r="2.2" fill="#34d399"><animate attributeName="opacity" values="1;0.2;1" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="770" cy="30" r="2.5" fill="#fbbf24"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="38" r="2.2" fill="#2dd4bf"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Subtle Sovereign Footer Signature -->
+    <text x="600" y="88" text-anchor="middle" fill="#cbd5e1" fill-opacity="0.88" font-family="'Segoe UI', 'Noto Naskh Arabic UI', -apple-system, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">SAFQA HUB PRO v2.0  ·  صفقة هاب برو  ·  SOVEREIGN OPEN SOURCE</text>
+  </g>
+</svg>

@@ -1,17 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104">
-  <rect width="1200" height="104" rx="16" fill="#0f1420" stroke="#243047" stroke-width="1.5"/>
-  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
-    <text x="120" y="48" fill="#f59e0b" font-size="28" font-weight="900">90</text>
-    <text x="120" y="76" fill="#94a3b8" font-size="13">Pro Features</text>
-    <text x="320" y="48" fill="#10b981" font-size="28" font-weight="900">27+</text>
-    <text x="320" y="76" fill="#94a3b8" font-size="13">AI Agents &amp; A2A</text>
-    <text x="520" y="48" fill="#38bdf8" font-size="28" font-weight="900">3 OS</text>
-    <text x="520" y="76" fill="#94a3b8" font-size="13">Win · Mac · Android</text>
-    <text x="720" y="48" fill="#a78bfa" font-size="28" font-weight="900">Auto</text>
-    <text x="720" y="76" fill="#94a3b8" font-size="13">System Language</text>
-    <text x="920" y="48" fill="#fb7185" font-size="28" font-weight="900">Live</text>
-    <text x="920" y="76" fill="#94a3b8" font-size="13">Safqa Hub Sync</text>
-    <text x="1100" y="48" fill="#22c55e" font-size="28" font-weight="900">$0</text>
-    <text x="1100" y="76" fill="#94a3b8" font-size="13">Running Cost</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 115" width="1200" height="115" role="img" aria-label="Safqa Hub Pro v2.0 Key Telemetry Stats">
+  <defs>
+    <linearGradient id="st-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141c2e"/>
+      <stop offset="55%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#080c15"/>
+    </linearGradient>
+
+    <linearGradient id="st-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="st-shadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="st-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="st-all">
+      <rect x="0" y="0" width="1200" height="115" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#st-all)">
+    <!-- 6 Balanced 3D Glass KPI Cards: 6*186 + 5*12 + 24 = 1200 -->
+    <g filter="url(#st-shadow)" font-family="'Segoe UI', 'Noto Naskh Arabic UI', -apple-system, system-ui, sans-serif" text-anchor="middle">
+
+      <!-- Card 1: 90 Pro Features -->
+      <g transform="translate(12 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#fbbf24"/>
+        <circle cx="168" cy="18" r="3.5" fill="#fbbf24" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#fde68a" font-size="30" font-weight="900">90</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">Pro Features</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">٩٠ ميزة احترافية</text>
+      </g>
+
+      <!-- Card 2: 27+ Agents -->
+      <g transform="translate(210 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#10b981" stroke-opacity="0.48" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#34d399"/>
+        <circle cx="168" cy="18" r="3.5" fill="#34d399" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#6ee7b7" font-size="30" font-weight="900">27+</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">AI Agents &amp; A2A</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">وكيل ذكي مستقل</text>
+      </g>
+
+      <!-- Card 3: Win/Mac/Android -->
+      <g transform="translate(408 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#38bdf8"/>
+        <circle cx="168" cy="18" r="3.5" fill="#38bdf8" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#7dd3fc" font-size="28" font-weight="900">3 OS</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">Win · Mac · Android</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">حزم تثبيت أصلية</text>
+      </g>
+
+      <!-- Card 4: Auto OS Locale -->
+      <g transform="translate(606 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#a78bfa"/>
+        <circle cx="168" cy="18" r="3.5" fill="#a78bfa" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#ddd6fe" font-size="28" font-weight="900">Auto</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">OS Locale · 6 Langs</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">كشف تلقائي للغة</text>
+      </g>
+
+      <!-- Card 5: Live Sync -->
+      <g transform="translate(804 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#fb7185"/>
+        <circle cx="168" cy="18" r="3.5" fill="#fb7185" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#fecdd3" font-size="28" font-weight="900">Live</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">MCP · Turso Sync</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">مزامنة حية فورية</text>
+      </g>
+
+      <!-- Card 6: $0 Cost -->
+      <g transform="translate(1002 10)">
+        <rect width="186" height="95" rx="15" fill="url(#st-card)" stroke="#22c55e" stroke-opacity="0.48" stroke-width="1.3"/>
+        <rect x="24" y="1" width="138" height="2.5" rx="1.25" fill="#4ade80"/>
+        <circle cx="168" cy="18" r="3.5" fill="#4ade80" filter="url(#st-glow)">
+          <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" begin="2.0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="93" y="45" fill="#86efac" font-size="30" font-weight="900">$0</text>
+        <text x="93" y="66" fill="#e2e8f0" font-size="12.5" font-weight="700">Running Cost</text>
+        <text x="93" y="83" fill="#94a3b8" font-size="10.5" font-weight="600">مجاني ومفتوح المصدر</text>
+      </g>
+    </g>
+
+    <!-- Subtle synchronized glass reflection sweep -->
+    <rect x="-180" y="10" width="160" height="95" fill="url(#st-sheen)">
+      <animate attributeName="x" from="-180" to="1320" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>

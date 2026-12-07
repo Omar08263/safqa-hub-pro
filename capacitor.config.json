@@ -2,7 +2,11 @@
   "appId": "com.safqa.hubpro",
   "appName": "Safqa Hub Pro",
   "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
   "android": {
-    "allowMixedContent": false
+    "allowMixedContent": false,
+    "backgroundColor": "#090b10"
   }
 }

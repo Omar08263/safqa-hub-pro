@@ -1,4 +1,4 @@
-// 90 Real, Categorized Pro Features (9 Domains x 10 Features = 90)
+// 90 Real, Categorized Pro Features (9 Domains x 10 Features = 90) + 3 Quick Presets
 export const DOMAINS = [
   { id: 'sync', icon: '🔄', ar: 'المزامنة والقيادة', en: 'Sync & Sovereign Command' },
   { id: 'agents', icon: '🤖', ar: 'أسطول الوكلاء (27+)', en: '27+ AI Agent Fleet' },
@@ -133,3 +133,43 @@ export const FEATURES_90 = DOMAINS.flatMap((d) =>
     enabled: true,
   })),
 ).map((f, i) => ({ ...f, num: i + 1 }));
+
+const EXECUTIVE_CORE_IDS = new Set([
+  'sync_01', 'sync_02', 'sync_03', 'sync_04', 'sync_06', 'sync_09', 'sync_10',
+  'agents_01', 'agents_02', 'agents_04', 'agents_06', 'agents_08', 'agents_10',
+  'federation_01', 'federation_03', 'federation_09', 'federation_10',
+  'catalog_01', 'catalog_02', 'catalog_03', 'catalog_04', 'catalog_06', 'catalog_07',
+  'qa_01', 'qa_02', 'qa_04', 'qa_06',
+  'security_01', 'security_02', 'security_03', 'security_09', 'security_10',
+  'native_01', 'native_02', 'native_08', 'native_09', 'native_10',
+]);
+
+const LOW_DATA_OFFLINE_IDS = new Set([
+  'sync_02', 'sync_03', 'sync_04', 'sync_07', 'sync_10',
+  'agents_01', 'agents_06',
+  'federation_03', 'federation_10',
+  'catalog_01', 'catalog_02', 'catalog_03', 'catalog_06',
+  'security_02', 'security_09', 'security_10',
+  'native_01', 'native_02', 'native_06', 'native_07', 'native_08', 'native_09', 'native_10',
+  'devops_09',
+]);
+
+export const FEATURE_PRESETS = {
+  all: {
+    id: 'all',
+    enabledIds: new Set(FEATURES_90.map((f) => f.id)),
+  },
+  executive: {
+    id: 'executive',
+    enabledIds: EXECUTIVE_CORE_IDS,
+  },
+  offline: {
+    id: 'offline',
+    enabledIds: LOW_DATA_OFFLINE_IDS,
+  },
+};
+
+export function getDisabledForPreset(presetId) {
+  const preset = FEATURE_PRESETS[presetId] || FEATURE_PRESETS.all;
+  return FEATURES_90.filter((f) => !preset.enabledIds.has(f.id)).map((f) => f.id);
+}

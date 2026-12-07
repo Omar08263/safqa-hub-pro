@@ -1,10 +1,13 @@
 name: CI
+
 on:
   push:
     branches: [main]
   pull_request:
+
 permissions:
   contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -13,5 +16,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm test
-      - run: npm run build:web
+      - name: Syntax check desktop & UI entrypoints
+        run: |
+          node --check src/ui/app.js
+          node --check electron/main.cjs
+      - name: Run unit tests
+        run: npm test
+      - name: Verify web bundle build
+        run: npm run build:web
