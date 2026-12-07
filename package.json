@@ -1,0 +1,37 @@
+{
+  "name": "safqa-hub-pro",
+  "version": "1.0.0",
+  "description": "Safqa Hub Pro — Standalone Cross-Platform Sovereign Control App (Windows, macOS, Android) with Auto System Locale, 90 Pro Features & Live Safqa Hub Sync",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build:web": "node scripts/prepare-dist.mjs",
+    "start": "electron ."
+  },
+  "build": {
+    "appId": "com.safqa.hubpro",
+    "productName": "Safqa Hub Pro",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "assets/**/*",
+      "src/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": ["nsis", "portable"]
+    },
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.productivity"
+    }
+  }
+}

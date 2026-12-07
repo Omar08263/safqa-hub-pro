@@ -1,0 +1,8 @@
+{
+  "appId": "com.safqa.hubpro",
+  "appName": "Safqa Hub Pro",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

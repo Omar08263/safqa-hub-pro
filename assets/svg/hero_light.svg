@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <linearGradient id="goldl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="50%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="22" fill="url(#bgl)" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="600" y="112" text-anchor="middle" fill="url(#goldl)" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">SAFQA HUB PRO</text>
+  <text x="600" y="158" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">صفقة هاب برو · مركز القيادة المستقل متعدد المنصات</text>
+  <text x="600" y="205" text-anchor="middle" fill="#475569" font-family="ui-monospace, monospace" font-size="15">Windows · macOS · Android  |  90 Pro Features  |  Auto System Locale  |  Live MCP + A2A Sync</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="50%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0b0f18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+  <circle cx="600" cy="140" r="240" fill="url(#glow)">
+    <animate attributeName="r" values="210;260;210" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g stroke="#f59e0b" stroke-opacity="0.16" fill="none">
+    <ellipse cx="600" cy="140" rx="460" ry="72"/>
+    <ellipse cx="600" cy="140" rx="340" ry="52" stroke="#10b981" stroke-opacity="0.2"/>
+  </g>
+  <text x="600" y="112" text-anchor="middle" fill="url(#gold)" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" letter-spacing="1.5">SAFQA HUB PRO</text>
+  <text x="600" y="158" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">صفقة هاب برو · مركز القيادة المستقل متعدد المنصات</text>
+  <text x="600" y="205" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="15">Windows · macOS · Android  |  90 Pro Features  |  Auto System Locale  |  Live MCP + A2A Sync</text>
+</svg>
